@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Configuración básica del documento -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio</title>
+  
+  <!-- Vinculación del archivo CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== ENCABEZADO (HEADER) ===== -->
+  <!-- Contiene el logo y el menú de navegación -->
+  <header class="header">
+    <div class="logo">
+      <!-- Imagen del logo del portafolio -->
+      <img src="descarga.png" alt="Logo" />
+    </div>
+
+    <!-- Menú de navegación con enlaces a secciones -->
+    <nav class="nav">
+      <a href="#home">Inicio</a>
+      <a href="#projects">Proyectos</a>
+      <a href="#experience">Experiencia</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+
+  <!-- ===== SECCIÓN PRINCIPAL (HERO) ===== -->
+  <!-- Presentación personal con avatar, texto y botones -->
+  <section id="home" class="hero">
+    <!-- Imagen o avatar del desarrollador -->
+    <img src="imagen.jpg" alt="Avatar" class="hero-img" />
+
+    <!-- Título principal -->
+    <h1>Yo programo y <br> creo contenido <span>sobre ello!</span></h1>
+
+    <!-- Descripción corta sobre la persona -->
+    <p>
+      Soy un desarrollador full-stack con más de 8 años de experiencia profesional,
+      especializado en desarrollo backend. Mi experiencia se centra en crear arquitecturas
+      sólidas y escalables basadas en SaaS dentro de la plataforma Amazon AWS.
+    </p>
+
+    <!-- Botones de acción: contacto y descarga de CV -->
+    <div class="hero-buttons">
+      <a href="#contact" class="btn primary">Contáctame</a>
+      <a href="#" class="btn secondary">Descargar CV</a>
+    </div>
+
+    <!-- Lista de lenguajes o herramientas dominadas -->
+    <h3 class="experience-title">EXPERIENCIA CON</h3>
+    <div class="tech-icons">
+      <img src="js.png" alt="JavaScript">
+      <img src="node.png" alt="Node.js">
+      <img src="html.png" alt="HTML5">
+      <img src="css.png" alt="CSS3">
+      <img src="tools.png" alt="Herramientas">
+    </div>
+  </section>
+
+
+  <!-- ===== SECCIÓN DE PROYECTOS ===== -->
+  <!-- Muestra algunos trabajos o proyectos realizados -->
+  <section id="projects" class="projects">
+    <h2>PROYECTOS</h2>
+
+    <!-- Cuadrícula de proyectos -->
+    <div class="project-grid">
+      <!-- Tarjeta 1 -->
+      <div class="project-card">
+        <img src="1.png" alt="Tutorial HTML">
+        <div class="project-info">
+          <p>CURSO / TUTORIAL</p>
+
+
+              <img src="html.jpg" alt="Curso de html" />
+          <h3>EL PODER DEL HTML</h3>
+          <a href="#">TUTORIAL DE HTML →</a>
+             <p>
+ Aprende desde cero cómo construir la estructura de una página web con HTML.
+Domina las etiquetas, títulos, párrafos, imágenes, enlaces y tablas.
+Este curso te enseñará los fundamentos esenciales para dar forma a cualquier sitio web.
+        </div>
+      </div>
+
+      <!-- Tarjeta 2 -->
+      <div class="project-card">
+        <img src="2.png" alt="Tutorial CSS">
+        <div class="project-info">
+          <p>CURSO / TUTORIAL</p>
+            <img src="css.png" alt="Curso de html" />
+          <h3>DESCUBRE LA MAGIA DEL CSS</h3>
+          <a href="#">TUTORIAL DE CSS →</a>
+<P>Descubre cómo dar estilo y personalidad a tus páginas web con CSS.
+Aprende a trabajar con colores, fuentes, animaciones y diseños responsivos.
+Transforma estructuras simples en interfaces modernas y atractivas.
+</P>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== SECCIÓN DE EXPERIENCIA LABORAL ===== -->
+  <!-- Información sobre trabajos previos -->
+  <section id="experience" class="experience">
+    <h2>EXPERIENCIA</h2>
+
+    <!-- Cada bloque representa una experiencia laboral -->
+    <div class="exp-card">
+      <div class="exp-header">
+        <img src="3.png" alt="Google" />
+        <h3>Ingeniero de Software Senior en Google</h3>
+        <span>Nov 2019 – Presente</span>
+      </div>
+      <p>
+        Como ingeniero de software en Google, participé en el desarrollo de soluciones innovadoras
+        para los algoritmos de búsqueda, colaborando con equipos multidisciplinarios.
+      </p>
+    </div>
+
+    <div class="exp-card">
+      <div class="exp-header">
+        <img src="4 (1).png" alt="Apple" />
+        <h3>Ingeniero de Software Junior en Apple</h3>
+        <span>Ene 2018 – Dic 2017</span>
+      </div>
+      <p>
+        Trabajé en proyectos de iOS enfocados en optimizar el rendimiento de aplicaciones
+        y mejorar la experiencia del usuario.
+      </p>
+    </div>
+
+    <div class="exp-card">
+      <div class="exp-header">
+        <img src="m5.png" alt="Meta" />
+        <h3>Ingeniero de Software en Meta</h3>
+        <span>Ene 2017 – Oct 2018</span>
+      </div>
+      <p>
+        Me enfoqué en el desarrollo backend y en la arquitectura de sistemas escalables
+        para mejorar la funcionalidad y fiabilidad de los servicios.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ===== SECCIÓN DE CONTACTO ===== -->
+  <!-- Información de contacto y redes sociales -->
+  <section id="contact" class="contact">
+    <h2>Contacto</h2>
+    <p>
+      Desarrollador full-stack con más de 8 años de experiencia práctica en diseño
+      e implementación de soluciones web robustas, escalables e innovadoras.
+    </p>
+    <p>Correo: <a href="mailto:alguien@gmail.com">limber34@gmail.com</a></p>
+
+    <!-- Iconos de redes o enlaces -->
+    <div class="social-icons">
+      <a href="#"><img src="g.png" alt="Correo"></a>
+      <a href="#"><img src="h.png" alt="GitHub"></a>
+      <a href="#"><img src="j.png" alt="LinkedIn"></a>
+    </div>
+  </section>
+
+
+  <!-- ===== PIE DE PÁGINA (FOOTER) ===== -->
+  <footer class="footer">
+    <p>© 2025 Limberth. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
